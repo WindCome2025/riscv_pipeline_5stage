@@ -1,0 +1,18 @@
+{
+"cSpell.words": [
+    "Dumpfile",
+    "Verilog"
+],
+"verilog.linting.linter": "verilator",
+"verilog.linting.verilator.runAtFileLocation": true,
+"verilog.linting.verilator.includePath": [
+    "./rtl/basic/",
+    "./rtl/alu/",
+    "./rtl/memory/",
+    "./rtl/control/",
+    "./rtl/register_file/",
+    "./rtl/cpu/",
+    "./rtl/hazard/"
+],
+"verilog.linting.verilator.arguments": "-Wno-UNOPTFLAT",
+}
